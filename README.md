@@ -1,7 +1,7 @@
 # Job Simulation Projects
 
-This repository contains a collection of **job simulation projects** completed as part of virtual work experience programs and hands-on learning initiatives.  
-Each project is designed to simulate real-world tasks typically assigned in professional software development, data, and technology roles.
+This repository contains a collection of **The Forage job simulation projects** completed as part of virtual work experience programs and hands-on learning initiatives.  
+Each project is designed to simulate real-world tasks typically assigned in professional software development, data specialisation, and technology roles.
 
 The goal of this repository is to showcase:
 - Practical problem-solving skills
